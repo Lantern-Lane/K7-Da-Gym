@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>K7 Da Gym — Model Town Branch</title>
+    <meta
+      name="description"
+      content="Concept demo website for K7 Da Gym, Model Town branch — Model Town Club, near Gulati Chowk, opp. HDFC Bank. Open daily 6am–9pm."
+    />
+    <meta property="og:title" content="K7 Da Gym — Model Town Branch" />
+    <meta
+      property="og:description"
+      content="Concept demo website for K7 Da Gym, Model Town branch. Open daily 6am–9pm."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#111214" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- Top Navigation Bar (3 clean zones + hairline scroll progress) -->
+    <header class="site-header" id="siteHeader">
+      <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+      <a class="brand-wordmark" href="#hero">K7 Da Gym</a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#offer">Offer</a>
+        <a href="#why">Why K7</a>
+        <a href="#planner">Planner</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <a class="btn btn-primary btn-header js-visit-today" href="#visit">Visit today</a>
+    </header>
+
+    <main id="main-content">
+      <!-- 1. Full-Screen 3D Hero -->
+      <section class="hero" id="hero" aria-label="K7 Da Gym Model Town branch">
+        <div class="hero-stage" id="heroStage">
+          <div
+            class="hero-canvas-wrap"
+            id="canvasWrap"
+            data-testid="barbell-canvas-wrap"
+            aria-hidden="true"
+          ></div>
+
+          <!-- Static SVG fallback shown automatically if WebGL is unavailable or lost -->
+          <div
+            class="hero-fallback"
+            id="heroFallback"
+            data-testid="hero-fallback"
+            hidden
+            aria-hidden="true"
+          >
+            <svg viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="320" cy="368" rx="238" ry="22" fill="#07080A" opacity="0.82" />
+              <!-- Floor platform -->
+              <rect x="86" y="346" width="468" height="18" rx="3" fill="#1B1D21" stroke="#2D3138" />
+              <rect x="108" y="352" width="424" height="4" fill="#DC2626" opacity="0.7" />
+              <!-- Rack uprights -->
+              <rect x="196" y="64" width="22" height="284" fill="#23262C" stroke="#373C45" />
+              <rect x="422" y="64" width="22" height="284" fill="#23262C" stroke="#373C45" />
+              <!-- Rack top beam -->
+              <rect x="196" y="64" width="248" height="20" fill="#1F2227" stroke="#373C45" />
+              <rect x="284" y="69" width="72" height="10" fill="#DC2626" />
+              <!-- Lower crossbeam -->
+              <rect x="218" y="302" width="204" height="14" fill="#1B1E23" stroke="#2F343C" />
+              <!-- Feet -->
+              <rect x="150" y="334" width="114" height="14" rx="2" fill="#23262C" stroke="#373C45" />
+              <rect x="376" y="334" width="114" height="14" rx="2" fill="#23262C" stroke="#373C45" />
+              <!-- J-cups -->
+              <path d="M188 182H226V214H188V200H214V182Z" fill="#2B2F37" stroke="#454B56" />
+              <path d="M452 182H414V214H452V200H426V182Z" fill="#2B2F37" stroke="#454B56" />
+              <!-- Barbell shaft -->
+              <rect x="74" y="191" width="492" height="10" rx="2" fill="#A1A8B4" />
+              <rect x="198" y="190" width="244" height="12" fill="#7D8490" />
+              <rect x="252" y="190" width="4" height="12" fill="#D8DDE6" />
+              <rect x="384" y="190" width="4" height="12" fill="#D8DDE6" />
+              <!-- Sleeves -->
+              <rect x="52" y="185" width="96" height="22" rx="2" fill="#B8C0CC" />
+              <rect x="492" y="185" width="96" height="22" rx="2" fill="#B8C0CC" />
+              <!-- Left plates -->
+              <rect x="130" y="116" width="20" height="160" rx="4" fill="#C81E1E" stroke="#EF4444" stroke-width="1.5" />
+              <rect x="108" y="122" width="19" height="148" rx="4" fill="#202328" stroke="#414650" stroke-width="1.5" />
+              <rect x="89" y="138" width="16" height="116" rx="3" fill="#292D34" stroke="#DC2626" stroke-width="1.2" />
+              <rect x="74" y="158" width="12" height="76" rx="2" fill="#8C94A2" stroke="#C5CCD8" />
+              <!-- Left collar -->
+              <rect x="58" y="176" width="12" height="40" rx="2" fill="#DC2626" />
+              <!-- Right plates -->
+              <rect x="490" y="116" width="20" height="160" rx="4" fill="#C81E1E" stroke="#EF4444" stroke-width="1.5" />
+              <rect x="513" y="122" width="19" height="148" rx="4" fill="#202328" stroke="#414650" stroke-width="1.5" />
+              <rect x="535" y="138" width="16" height="116" rx="3" fill="#292D34" stroke="#DC2626" stroke-width="1.2" />
+              <rect x="554" y="158" width="12" height="76" rx="2" fill="#8C94A2" stroke="#C5CCD8" />
+              <!-- Right collar -->
+              <rect x="570" y="176" width="12" height="40" rx="2" fill="#DC2626" />
+            </svg>
+          </div>
+
+          <div class="hero-scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero-content container">
+          <div class="hero-rule" id="heroRule" aria-hidden="true"></div>
+          <p class="hero-kicker hero-stagger">Model Town branch · Daily 6am–9pm</p>
+          <h1 class="hero-title">
+            <span class="title-mask"><span class="title-line">K7 Da Gym</span></span>
+          </h1>
+          <p class="hero-lead hero-stagger">
+            Helpful staff, affordable pricing, and couple discounts — right at Model Town Club,
+            near Gulati Chowk, opposite HDFC Bank.
+          </p>
+
+          <div class="hero-actions hero-stagger">
+            <a class="btn btn-primary btn-lg js-visit-today" href="#visit">Visit today</a>
+            <a
+              class="btn btn-secondary btn-lg js-directions"
+              href="https://www.google.com/maps/search/?api=1&query=K7+Da+Gym+Model+Town+Club+near+Gulati+Chowk+opp+HDFC+Bank"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Directions
+            </a>
+            <!-- Hidden until phone number is confirmed -->
+            <a class="btn btn-secondary btn-lg js-call-btn" href="#" hidden>Call</a>
+          </div>
+
+          <div class="hero-foot hero-stagger" aria-hidden="true">
+            <span class="scroll-line"><span></span></span>
+            <p class="hero-hint">Drag bar to rotate · Scroll to disassemble</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. What We Offer (3D Tilt Cards) -->
+      <section class="section section-offer" id="offer" aria-labelledby="offer-heading">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="section-kicker">What we offer</p>
+            <h2 class="section-title" id="offer-heading">Straightforward training in Model Town</h2>
+            <p class="section-copy">
+              Focused on what matters when you show up to train. Current pricing and couple
+              discount details are confirmed directly with the owner at the desk.
+            </p>
+          </div>
+
+          <div class="offer-grid">
+            <article class="tilt-card tilt-card-featured reveal" data-tilt>
+              <div class="tilt-sheen" aria-hidden="true"></div>
+              <span class="corner-mark tl" aria-hidden="true"></span>
+              <span class="corner-mark br" aria-hidden="true"></span>
+              <div class="card-inner">
+                <span class="card-index">01</span>
+                <h3 class="card-title">Helpful staff</h3>
+                <p class="card-copy">
+                  Supportive floor staff ready to help you settle in, answer questions, and stay on
+                  track with your daily sessions — whether it is your first visit or part of your
+                  regular routine.
+                </p>
+                <p class="card-meta">Daily floor support · 6am–9pm</p>
+              </div>
+            </article>
+
+            <article class="tilt-card reveal" data-tilt>
+              <div class="tilt-sheen" aria-hidden="true"></div>
+              <span class="corner-mark tl" aria-hidden="true"></span>
+              <div class="card-inner">
+                <span class="card-index">02</span>
+                <h3 class="card-title">Affordable pricing</h3>
+                <p class="card-copy">
+                  Membership options aimed at staying accessible for regular training. Walk in to
+                  confirm the latest plans with the owner.
+                </p>
+                <p class="card-meta">Rates confirmed in person</p>
+              </div>
+            </article>
+
+            <article class="tilt-card reveal" data-tilt>
+              <div class="tilt-sheen" aria-hidden="true"></div>
+              <span class="corner-mark tl" aria-hidden="true"></span>
+              <div class="card-inner">
+                <span class="card-index">03</span>
+                <h3 class="card-title">Couple discounts</h3>
+                <p class="card-copy">
+                  Planning to train together? Ask at the front desk about couple discount
+                  availability and terms.
+                </p>
+                <p class="card-meta">Confirm with owner</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Why People Choose Us -->
+      <section class="section section-why" id="why" aria-labelledby="why-heading">
+        <div class="container">
+          <div class="why-layout">
+            <div class="why-intro reveal">
+              <p class="section-kicker">Why people choose us</p>
+              <h2 class="section-title" id="why-heading">Easy to reach. Simple to start.</h2>
+              <p class="section-copy">
+                No complicated sign-up pitch — just a consistent schedule, a landmark address you
+                already know, and a welcoming team you can talk to face to face.
+              </p>
+
+              <div class="hours-ruler" aria-label="Daily opening hours from 6am to 9pm">
+                <div class="hours-ruler-top">
+                  <span>Daily schedule</span>
+                  <span id="hoursStatusLabel">6am – 9pm</span>
+                </div>
+                <div class="hours-track">
+                  <div class="hours-open-band" aria-hidden="true"></div>
+                  <div class="hours-needle" id="hoursNeedle" aria-hidden="true"></div>
+                </div>
+                <div class="hours-ticks" aria-hidden="true">
+                  <span>12am</span>
+                  <span>6am</span>
+                  <span>12pm</span>
+                  <span>6pm</span>
+                  <span>12am</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="why-list">
+              <div class="why-row reveal">
+                <span class="why-num">01</span>
+                <div class="why-body">
+                  <h3>Consistent daily hours</h3>
+                  <p>Open every day from 6am to 9pm, giving early risers and evening lifters the same reliable window.</p>
+                </div>
+              </div>
+
+              <div class="why-row reveal">
+                <span class="why-num">02</span>
+                <div class="why-body">
+                  <h3>Familiar Model Town landmark</h3>
+                  <p>Set inside Model Town Club, near Gulati Chowk and directly opposite HDFC Bank for an easy daily commute.</p>
+                </div>
+              </div>
+
+              <div class="why-row reveal">
+                <span class="why-num">03</span>
+                <div class="why-body">
+                  <h3>Personal guidance, fair rates</h3>
+                  <p>Helpful staff on hand paired with affordable pricing and couple discounts — confirm exact details with the owner when you visit.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Signature Interactive Feature: Weekly Workout-Day Picker -->
+      <section class="section section-planner" id="planner" aria-labelledby="planner-heading">
+        <div class="container">
+          <div class="planner-header reveal">
+            <div>
+              <p class="section-kicker">Weekly workout-day picker</p>
+              <h2 class="section-title" id="planner-heading">Plan your week around 6am–9pm</h2>
+            </div>
+            <div class="planner-summary-wrap">
+              <p class="planner-summary" id="plannerSummary" aria-live="polite">
+                5 training days · 2 rest days
+              </p>
+              <div class="planner-meter" aria-hidden="true">
+                <div class="planner-meter-fill" id="plannerMeterFill"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="planner-shell reveal" data-testid="workout-planner">
+            <div class="day-tabs-wrap">
+              <div class="day-tabs" role="tablist" aria-label="Days of the week" id="dayTabs"></div>
+              <div class="day-tab-indicator" id="dayTabIndicator" aria-hidden="true"></div>
+            </div>
+
+            <div
+              class="day-panel"
+              role="tabpanel"
+              id="dayPanel"
+              aria-live="polite"
+            >
+              <div class="day-panel-top">
+                <div>
+                  <p class="day-panel-kicker" id="dayPanelKicker">Selected day</p>
+                  <h3 class="day-panel-title" id="dayPanelTitle">Monday</h3>
+                </div>
+                <p class="day-panel-hours">Gym open 6am–9pm</p>
+              </div>
+
+              <div class="planner-group">
+                <p class="planner-label" id="focusLabel">Choose focus for this day</p>
+                <div class="focus-options" role="radiogroup" aria-labelledby="focusLabel" id="focusOptions"></div>
+              </div>
+
+              <div class="planner-group">
+                <p class="planner-label" id="slotLabel">Preferred visit window</p>
+                <div class="slot-options" role="radiogroup" aria-labelledby="slotLabel" id="slotOptions"></div>
+              </div>
+
+              <p class="planner-note" id="plannerNote"></p>
+            </div>
+
+            <div class="week-strip" id="weekStrip" aria-label="Saved weekly overview"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Visit Us -->
+      <section class="section section-visit" id="visit" aria-labelledby="visit-heading">
+        <div class="container">
+          <div class="visit-grid">
+            <div class="visit-info reveal">
+              <p class="section-kicker">Visit us</p>
+              <h2 class="section-title" id="visit-heading">Drop in during open hours</h2>
+
+              <dl class="visit-facts">
+                <div class="visit-fact">
+                  <dt>Branch</dt>
+                  <dd>K7 Da Gym — Model Town branch</dd>
+                </div>
+                <div class="visit-fact">
+                  <dt>Address</dt>
+                  <dd>Model Town Club, near Gulati Chowk, opp. HDFC Bank</dd>
+                </div>
+                <div class="visit-fact">
+                  <dt>Hours</dt>
+                  <dd id="visitHoursText">Daily, 6:00 AM – 9:00 PM</dd>
+                </div>
+                <div class="visit-fact">
+                  <dt>Phone &amp; WhatsApp</dt>
+                  <dd id="visitPhoneNote">To be confirmed with owner</dd>
+                </div>
+              </dl>
+
+              <div class="visit-actions">
+                <a
+                  class="btn btn-primary btn-lg js-directions"
+                  href="https://www.google.com/maps/search/?api=1&query=K7+Da+Gym+Model+Town+Club+near+Gulati+Chowk+opp+HDFC+Bank"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Directions
+                </a>
+                <!-- Hidden until phone number is confirmed -->
+                <a class="btn btn-secondary btn-lg js-call-btn" href="#" hidden>Call</a>
+                <a
+                  class="btn btn-whatsapp btn-lg js-whatsapp-btn"
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  hidden
+                >
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+
+            <!-- Conceptual landmark schematic (not a photo or satellite map) -->
+            <div class="landmark-card reveal" aria-label="Landmark guide for K7 Da Gym">
+              <span class="corner-mark tl" aria-hidden="true"></span>
+              <span class="corner-mark br" aria-hidden="true"></span>
+              <p class="landmark-kicker">Landmark guide</p>
+              <svg
+                class="landmark-svg"
+                viewBox="0 0 420 260"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Conceptual diagram showing Model Town Club near Gulati Chowk and opposite HDFC Bank"
+              >
+                <rect x="0" y="0" width="420" height="260" rx="6" fill="#101114" />
+                <!-- Subtle architectural grid lines -->
+                <path d="M0 65H420M0 195H420M210 0V260M315 0V260" stroke="rgba(245,243,239,0.035)" stroke-width="1" />
+                <!-- Main roads -->
+                <line x1="16" y1="138" x2="404" y2="138" stroke="#22252B" stroke-width="28" />
+                <line x1="16" y1="138" x2="404" y2="138" stroke="#3F444E" stroke-width="1.2" stroke-dasharray="9 9" />
+                <line x1="108" y1="16" x2="108" y2="244" stroke="#22252B" stroke-width="22" />
+                <!-- Animated conceptual approach path -->
+                <path
+                  class="route-trace"
+                  d="M108 138 H240 V106"
+                  stroke="#DC2626"
+                  stroke-width="2"
+                  stroke-dasharray="5 6"
+                  stroke-linecap="round"
+                />
+                <!-- Gulati Chowk roundabout -->
+                <circle cx="108" cy="138" r="24" fill="#101114" stroke="#4D535E" stroke-width="1.8" />
+                <circle cx="108" cy="138" r="7.5" fill="#2A2D34" />
+                <text x="108" y="186" text-anchor="middle" fill="#B6B1A8" font-family="Manrope, sans-serif" font-size="11" font-weight="600">
+                  Gulati Chowk
+                </text>
+
+                <!-- K7 Da Gym / Model Town Club -->
+                <rect x="216" y="42" width="170" height="64" rx="5" fill="#191B20" stroke="#C81E1E" stroke-width="1.4" />
+                <circle cx="239" cy="74" r="5.5" fill="#DC2626" />
+                <text x="255" y="70" fill="#F5F3EF" font-family="Barlow Condensed, sans-serif" font-size="21" font-weight="700" letter-spacing="0.02em">
+                  K7 Da Gym
+                </text>
+                <text x="255" y="89" fill="#B6B1A8" font-family="Manrope, sans-serif" font-size="11">
+                  Model Town Club
+                </text>
+
+                <!-- HDFC Bank opposite -->
+                <rect x="226" y="172" width="150" height="54" rx="5" fill="#16181D" stroke="#363A43" stroke-width="1.2" />
+                <text x="301" y="197" text-anchor="middle" fill="#E3DFD7" font-family="Manrope, sans-serif" font-size="12" font-weight="700">
+                  HDFC Bank
+                </text>
+                <text x="301" y="213" text-anchor="middle" fill="#928D85" font-family="Manrope, sans-serif" font-size="10">
+                  Opposite across road
+                </text>
+              </svg>
+              <p class="landmark-caption">Conceptual schematic for quick orientation. Use Directions for live routing.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-brand">K7 Da Gym · Model Town branch · Daily 6am–9pm</p>
+        <p class="footer-disclaimer">Concept demo, not the official website</p>
+      </div>
+    </footer>
+
+    <!-- Fixed bottom WhatsApp bar: hidden until a confirmed number is set in app.js -->
+    <a
+      class="whatsapp-sticky js-whatsapp-btn"
+      id="whatsappSticky"
+      href="#"
+      target="_blank"
+      rel="noopener noreferrer"
+      hidden
+    >
+      WhatsApp K7 Da Gym
+    </a>
+
+    <!-- GSAP + ScrollTrigger from CDN -->
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

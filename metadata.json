@@ -1,0 +1,6 @@
+{
+  "name": "K7 Da Gym — Model Town Branch Concept",
+  "description": "Mobile-first one-page concept website for K7 Da Gym, Model Town branch, featuring a procedural 3D barbell rack and weekly workout-day picker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
